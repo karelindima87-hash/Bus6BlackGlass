@@ -32,7 +32,9 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+  uses: android-actions/setup-android@v3
+  with:
+    packages: ''
 
       - name: Set up Gradle
         uses: gradle/gradle-build-action@v3
